@@ -1,0 +1,30 @@
+/* Recipe Compact: tighter top-of-note spacing for recipe notes.
+   Install: Settings > Appearance > CSS snippets > open the snippets folder,
+   drop this file in, then toggle it on. Adjust the numbers to taste. */
+
+/* Smaller note title with less space beneath it */
+.inline-title {
+  --inline-title-size: 1.8em;
+  --inline-title-margin-bottom: 0.2em;
+  margin-bottom: 0.2em;
+}
+
+/* Tighten the Properties block */
+.metadata-container {
+  margin-top: 0;
+  margin-bottom: 0.5em;
+}
+.metadata-properties-heading {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* Less space above headings and the intro quote */
+.markdown-preview-view h2,
+.markdown-source-view.mod-cm6 .HyperMD-header-2 {
+  margin-top: 0.9em;
+}
+.markdown-preview-view blockquote {
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
