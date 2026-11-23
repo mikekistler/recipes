@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Recipes/Dream Bars.md",
+                "file": "Recipes/Foolproof Pancakes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Dream Bars"
+              "title": "Foolproof Pancakes"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Recipes/Dream Bars.md",
+                "file": "Recipes/Foolproof Pancakes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Recipes/Dream Bars.md",
+                "file": "Recipes/Foolproof Pancakes.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Recipes/Dream Bars.md",
+                "file": "Recipes/Foolproof Pancakes.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,14 +191,27 @@
   "active": "342f6004dfc59ad0",
   "lastOpenFiles": [
     "Recipes/Dream Bars.md",
+    "README.md.new",
+    "Recipes/Foolproof Pancakes.md",
+    "recipe_llm.swift.new",
+    "pdf_to_recipe.py",
+    "recipe_llm.swift",
+    "00-START-HERE.md",
+    "RECIPE_CONVERTER_README.txt",
+    "__pycache__/setup.cpython-314.pyc",
+    "__pycache__/batch_convert_recipes.cpython-314.pyc",
+    "SETUP_COMPLETE.md",
+    "SETUP_SUMMARY.md",
+    "setup.py",
+    "Foolproof Pancakes.pdf",
+    "batch_convert_recipes.py",
+    "QUICKSTART.md",
+    "CONVERTER_README.md",
     "Templates/Recipe.md",
-    "Recipes",
     "Sources/A Taste Of Oregon.md",
     "Images/A Taste Of Oregon.jpg",
-    "Images",
     "Templates/Source.md",
     "Sources/A Taste Of Oregon.jpg",
-    "README.md",
-    "Sources"
+    "README.md"
   ]
 }

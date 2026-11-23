@@ -1,0 +1,8 @@
+[project]
+name = "recipe-converter"
+version = "0.1.0"
+description = "Convert PDF recipes to Obsidian notes using Apple's on-device model"
+requires-python = ">=3.10"
+dependencies = [
+    "PyPDF2>=3.0",
+]
