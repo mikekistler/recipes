@@ -4,5 +4,6 @@ version = "0.1.0"
 description = "Convert PDF recipes to Obsidian notes using Apple's on-device model"
 requires-python = ">=3.10"
 dependencies = [
+    "apple-fm-sdk>=0.2.2",
     "PyPDF2>=3.0",
 ]

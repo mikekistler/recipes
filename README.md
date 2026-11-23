@@ -7,7 +7,7 @@ The text is extracted with Apple's **on-device foundation model** (the model beh
 ## Requirements
 
 - macOS 26+ on a Mac with Apple Intelligence enabled
-- Xcode Command Line Tools (`xcode-select --install`), used to compile a small Swift helper
+- Xcode 26+ (installed and opened once to accept the license). The first `uv run` builds Apple's [`apple-fm-sdk`](https://github.com/apple/python-apple-fm-sdk) from source, which needs it.
 - [uv](https://docs.astral.sh/uv/)
 
 ## Usage
@@ -24,16 +24,13 @@ The note is written to `Recipes/<title>.md`. Options:
 | `-t PATH` | Use a different template (default `Templates/Recipe.md`) |
 | `-f` | Overwrite an existing note |
 
-The first run compiles `recipe_llm.swift` into `.build/` (about 20 seconds). Later runs reuse it.
-
 ## How it works
 
-1. `pdf_to_recipe.py` extracts the PDF text with PyPDF2.
-2. `recipe_llm.swift` sends it to the on-device model using guided generation and returns structured JSON.
-3. The script fills in the template's frontmatter and sections.
+1. Extract the PDF text with PyPDF2.
+2. Send it to the on-device model through `apple-fm-sdk`, using guided generation (`@fm.generable`) to get a structured recipe.
+3. Fill in the template's frontmatter and sections.
 
 ## Notes
 
 - PDFs must contain text; scanned images are not OCR'd.
 - The on-device model is small. Review the result, especially quantities and times.
-- `apple-fm-sdk` (Apple's Python package) is not used because it requires a full Xcode install.

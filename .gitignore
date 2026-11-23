@@ -47,5 +47,3 @@ Thumbs.db
 # Project-specific
 Sources/sample_recipe.pdf
 
-# Compiled Swift helper
-.build/

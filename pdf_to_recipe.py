@@ -2,37 +2,45 @@
 """Convert a PDF recipe to an Obsidian note using Apple's on-device model."""
 
 import argparse
-import json
+import asyncio
 import re
-import subprocess
 import sys
 from datetime import date
 from pathlib import Path
 
+import apple_fm_sdk as fm
 from PyPDF2 import PdfReader
 
 ROOT = Path(__file__).parent
-HELPER_SRC = ROOT / "recipe_llm.swift"
-HELPER_BIN = ROOT / ".build" / "recipe_llm"
+
+INSTRUCTIONS = (
+    "You extract recipes from text. Copy the recipe faithfully: do not invent "
+    "ingredients, steps, times or quantities. Use an empty string for anything "
+    "the text does not state."
+)
 
 
-def build_helper() -> Path:
-    """Compile the Swift helper if the binary is missing or stale."""
-    if HELPER_BIN.exists() and HELPER_BIN.stat().st_mtime >= HELPER_SRC.stat().st_mtime:
-        return HELPER_BIN
-    print("Compiling Swift helper (first run only)...")
-    HELPER_BIN.parent.mkdir(exist_ok=True)
-    result = subprocess.run(
-        ["swiftc", "-parse-as-library", "-O", str(HELPER_SRC), "-o", str(HELPER_BIN)],
-        capture_output=True,
-        text=True,
-    )
-    if result.returncode != 0:
-        sys.exit(
-            f"Failed to compile {HELPER_SRC.name}. Needs macOS 26+ and the Xcode "
-            f"Command Line Tools (xcode-select --install).\n{result.stderr}"
-        )
-    return HELPER_BIN
+@fm.generable
+class IngredientGroup:
+    name: str = fm.guide("Group name such as 'Bars' or 'Frosting'. Use 'Main' if there is only one group.")
+    items: list[str] = fm.guide("Ingredients exactly as written, including quantities.")
+
+
+@fm.generable
+class Recipe:
+    title: str = fm.guide("The recipe title.")
+    description: str = fm.guide("One-sentence description of the dish.")
+    cuisine: str = fm.guide("Cuisine, e.g. 'American'. Empty string if unknown.")
+    meal: list[str] = fm.guide("Lowercase meal types such as breakfast, lunch, dinner, dessert, snack.")
+    servings: str = fm.guide("Servings or yield exactly as written. Empty string if not stated.")
+    prep_time: str = fm.guide("Prep time as written, e.g. '15 minutes'. Empty string if not stated.")
+    cook_time: str = fm.guide("Cook time as written, e.g. '20 minutes'. Empty string if not stated.")
+    total_time: str = fm.guide("Total time as written. Empty string if not stated.")
+    ingredients: list[IngredientGroup] = fm.guide("Ingredient groups in the order they appear.")
+    instructions: list[str] = fm.guide("Each step of the method in order, without step numbers.")
+    substitutions: str = fm.guide("Ingredient substitutions mentioned in the recipe. Empty string if none.")
+    storage: str = fm.guide("Make-ahead or storage advice mentioned in the recipe. Empty string if none.")
+    source: str = fm.guide("Where the recipe came from (book, website, author). Empty string if not stated.")
 
 
 def extract_pdf_text(pdf_path: Path) -> str:
@@ -40,11 +48,20 @@ def extract_pdf_text(pdf_path: Path) -> str:
     return "\n".join(page.extract_text() or "" for page in reader.pages)
 
 
-def extract_recipe(text: str) -> dict:
-    result = subprocess.run([str(build_helper())], input=text, capture_output=True, text=True)
-    if result.returncode != 0:
-        sys.exit(result.stderr.strip() or "Apple on-device model failed")
-    recipe = json.loads(result.stdout)
+async def extract_recipe(text: str) -> dict:
+    available, reason = fm.SystemLanguageModel().is_available()
+    if not available:
+        sys.exit(f"Apple Intelligence model unavailable: {reason}")
+
+    session = fm.LanguageModelSession(instructions=INSTRUCTIONS)
+    result = await session.respond(
+        f"Extract the recipe from this text:\n\n{text}",
+        generating=Recipe,
+        options=fm.GenerationOptions(sampling=fm.SamplingMode.greedy()),
+    )
+
+    recipe = {key: getattr(result, key) for key in Recipe.__annotations__}
+    recipe["ingredients"] = [{"name": g.name, "items": g.items} for g in result.ingredients]
     # The small on-device model sometimes writes a placeholder instead of an empty string
     placeholders = {"not stated", "not specified", "n/a", "none", "unknown"}
     return {
@@ -68,9 +85,9 @@ def render_frontmatter(template: str, recipe: dict) -> str:
     scalars = {
         "cuisine": recipe["cuisine"],
         "servings": recipe["servings"],
-        "prep_time": recipe["prepTime"],
-        "cook_time": recipe["cookTime"],
-        "total_time": recipe["totalTime"],
+        "prep_time": recipe["prep_time"],
+        "cook_time": recipe["cook_time"],
+        "total_time": recipe["total_time"],
     }
     for key, value in scalars.items():
         if value.strip():
@@ -121,7 +138,7 @@ def main():
         sys.exit("No text found in PDF (scanned image?)")
 
     print("Extracting recipe with Apple's on-device model...")
-    recipe = extract_recipe(text)
+    recipe = asyncio.run(extract_recipe(text))
 
     template = args.template.read_text()
     note = f"{render_frontmatter(template, recipe)}\n\n{render_body(template, recipe)}\n"
