@@ -183,7 +183,13 @@
   },
   "active": "15dc50773ce7cab3",
   "lastOpenFiles": [
+    "Recipes/Simple Texas Pecan Pie.md",
     "Menus/Thanksgiving.canvas",
+    "Recipes/Texas Pecan Pie.md",
+    "Techniques/How to Melt Chocolate.md",
+    "Techniques",
+    "Recipes/Matt's Coffee Cake.md",
+    "README.md",
     "Recipes/Northwestern Wild Mushroom Stuffing.md",
     "Sources/Bon Appétit.md",
     "Templates/Source.md",
@@ -204,12 +210,10 @@
     "__pycache__/batch_convert_recipes.cpython-314.pyc",
     "SETUP_COMPLETE.md",
     "SETUP_SUMMARY.md",
-    "setup.py",
     "QUICKSTART.md",
     "CONVERTER_README.md",
     "Sources/A Taste Of Oregon.md",
     "Images/A Taste Of Oregon.jpg",
-    "Sources/A Taste Of Oregon.jpg",
-    "README.md"
+    "Sources/A Taste Of Oregon.jpg"
   ]
 }

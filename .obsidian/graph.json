@@ -18,7 +18,7 @@
       "query": "path:Recipes  ",
       "color": {
         "a": 1,
-        "rgb": 14725458
+        "rgb": 5431439
       }
     },
     {
@@ -26,6 +26,13 @@
       "color": {
         "a": 1,
         "rgb": 15604581
+      }
+    },
+    {
+      "query": "path:Techniques  ",
+      "color": {
+        "a": 1,
+        "rgb": 14860834
       }
     }
   ],
