@@ -1,0 +1,44 @@
+{
+  "collapse-filter": false,
+  "search": "-path:Templates -file:README.md",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:Sources",
+      "color": {
+        "a": 1,
+        "rgb": 1388179
+      }
+    },
+    {
+      "query": "path:Recipes  ",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
+      }
+    },
+    {
+      "query": "path:Menus",
+      "color": {
+        "a": 1,
+        "rgb": 15604581
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 2.5749721795421694,
+  "close": true
+}
