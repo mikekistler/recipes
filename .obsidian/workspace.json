@@ -11,10 +11,14 @@
             "id": "15dc50773ce7cab3",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Recipes/Tutti's French Toast.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tutti's French Toast"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Recipes/Tutti's French Toast.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Recipes/Tutti's French Toast.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Recipes/Tutti's French Toast.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -183,9 +190,14 @@
   },
   "active": "15dc50773ce7cab3",
   "lastOpenFiles": [
-    "Recipes/Simple Texas Pecan Pie.md",
-    "Menus/Thanksgiving.canvas",
     "Recipes/Texas Pecan Pie.md",
+    "Recipes/Tutti's French Toast.md",
+    "Recipes/Yankee Oatmeal Molasses Bread.md",
+    "Templates/Recipe.md",
+    "Menus/Thanksgiving.canvas",
+    "Images/yankee_oatmeal_molasses_bread.png",
+    "Recipes/Roast Turkey with Herb Rub and Shitake Mushroom Gravy.md",
+    "Recipes/Simple Texas Pecan Pie.md",
     "Techniques/How to Melt Chocolate.md",
     "Techniques",
     "Recipes/Matt's Coffee Cake.md",
@@ -193,9 +205,7 @@
     "Recipes/Northwestern Wild Mushroom Stuffing.md",
     "Sources/Bon Appétit.md",
     "Templates/Source.md",
-    "Recipes/Roast Turkey with Herb Rub and Shitake Mushroom Gravy.md",
     "Menus",
-    "Templates/Recipe.md",
     "Recipes/Foolproof Pancakes.md",
     "Recipes/Roast Turkey with Herb Rub and Shitake Mushr oom Gravy.md",
     "Foolproof Pancakes.pdf",
