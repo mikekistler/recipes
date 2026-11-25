@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Recipes/Tutti's French Toast.md",
-                "mode": "source",
-                "source": false
+                "file": "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
+                "mode": "preview",
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Tutti's French Toast"
+              "title": "Linguine with Chicken, Leeks, and Tomatoes"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Recipes/Tutti's French Toast.md",
+                "file": "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Recipes/Tutti's French Toast.md",
+                "file": "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Recipes/Tutti's French Toast.md",
+                "file": "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,21 +190,24 @@
   },
   "active": "15dc50773ce7cab3",
   "lastOpenFiles": [
-    "Recipes/Texas Pecan Pie.md",
+    "Recipes/Pasta with Spinach, Sausage, and Roquefort Cream Sauce.md",
+    "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
+    "Templates/Recipe.md",
+    "Templates/Source.md",
+    "Techniques/Prep of whole beef tenderloin.md",
+    "Techniques/How to Melt Chocolate.md",
     "Recipes/Tutti's French Toast.md",
     "Recipes/Yankee Oatmeal Molasses Bread.md",
-    "Templates/Recipe.md",
+    "Recipes/Texas Pecan Pie.md",
     "Menus/Thanksgiving.canvas",
     "Images/yankee_oatmeal_molasses_bread.png",
     "Recipes/Roast Turkey with Herb Rub and Shitake Mushroom Gravy.md",
     "Recipes/Simple Texas Pecan Pie.md",
-    "Techniques/How to Melt Chocolate.md",
     "Techniques",
     "Recipes/Matt's Coffee Cake.md",
     "README.md",
     "Recipes/Northwestern Wild Mushroom Stuffing.md",
     "Sources/Bon Appétit.md",
-    "Templates/Source.md",
     "Menus",
     "Recipes/Foolproof Pancakes.md",
     "Recipes/Roast Turkey with Herb Rub and Shitake Mushr oom Gravy.md",

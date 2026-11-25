@@ -10,8 +10,7 @@ cook_time:
 total_time:
 rating:
 favorite: false
-date_added:
-  "{ date }":
+date_added: "{{date:YYYY-MM-DD}}"
 last_made:
 image:
 ---
@@ -43,6 +42,6 @@ image:
 - **Make-ahead / storage:** 
 - **Tweaks for next time:** 
 
-## Where It's From
+## Source
 
 <!-- Embed a photo or scan of the original card or page, e.g. ![[grandma-card.jpg]] -->

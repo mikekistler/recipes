@@ -10,8 +10,7 @@ cook_time:
 total_time:
 rating:
 favorite: false
-date_added:
-  "{ date }":
+date_added: 2026-11-24
 last_made:
 image:
 ---
