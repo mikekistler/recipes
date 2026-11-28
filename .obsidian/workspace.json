@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
+                "file": "Recipes/Apple Oatmeal Crunch.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Linguine with Chicken, Leeks, and Tomatoes"
+              "title": "Apple Oatmeal Crunch"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 348.328125
   },
   "right": {
     "id": "806f0f5566cdf4b4",
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
+                "file": "Recipes/Apple Oatmeal Crunch.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
+                "file": "Recipes/Apple Oatmeal Crunch.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
+                "file": "Recipes/Apple Oatmeal Crunch.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,8 +190,12 @@
   },
   "active": "15dc50773ce7cab3",
   "lastOpenFiles": [
-    "Recipes/Pasta with Spinach, Sausage, and Roquefort Cream Sauce.md",
+    "Images/Pasted image 20261128161632.png",
+    "Recipes/Sour Cream Lemon Pie.md",
+    "Recipes/Apple Oatmeal Crunch.md",
+    "Recipes/Simple Texas Pecan Pie.md",
     "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
+    "Recipes/Pasta with Spinach, Sausage, and Roquefort Cream Sauce.md",
     "Templates/Recipe.md",
     "Templates/Source.md",
     "Techniques/Prep of whole beef tenderloin.md",
@@ -202,7 +206,6 @@
     "Menus/Thanksgiving.canvas",
     "Images/yankee_oatmeal_molasses_bread.png",
     "Recipes/Roast Turkey with Herb Rub and Shitake Mushroom Gravy.md",
-    "Recipes/Simple Texas Pecan Pie.md",
     "Techniques",
     "Recipes/Matt's Coffee Cake.md",
     "README.md",
@@ -225,7 +228,6 @@
     "SETUP_SUMMARY.md",
     "QUICKSTART.md",
     "CONVERTER_README.md",
-    "Sources/A Taste Of Oregon.md",
     "Images/A Taste Of Oregon.jpg",
     "Sources/A Taste Of Oregon.jpg"
   ]
