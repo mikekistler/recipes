@@ -15,13 +15,12 @@ date_added: 2026-11-24
 last_made:
 image:
 ---
+
 ![[yankee_oatmeal_molasses_bread.png]]
 
-> A butter and molasses glaze gives this delicately flavored loaf a glossy finish, which makes for a beautiful presentation at the table. It will complement any of the turkeys, side dishes or vegetables featured in this issue, but it would be particularly lovely when sliced and served alongside the Roast Turkey with Maple Herb Butter and Gravy (page 73).
+> A butter and molasses glaze gives this delicately flavored loaf a glossy finish, which makes for a beautiful presentation at the Thanksgiving table.
 
 ## Ingredients
-
-### Main
 
 - [ ] 1/2 cup packed old-fashioned oats
 - [ ] 3/4 cup boiling water
@@ -31,12 +30,11 @@ image:
 - [ ] 2 tablespoons (1/4 stick) butter, room temperature
 - [ ] 1 1/4 teaspoons salt
 - [ ] 4 1/2 cups (about) unbleached all purpose flour
-- [ ] tablespoon melted butter mixed with 1 teaspoon light unsulfured molasses (glaze)
-- [ ] tablespoon old-fashioned oats
 
 ### Glaze
 
-- [ ] tablespoon melted butter mixed with 1 teaspoon light unsulfured molasses (glaze)
+- [ ] 1 tablespoon melted butter mixed with 1 teaspoon light unsulfured molasses
+- [ ] 1 tablespoon old-fashioned oats
 
 ## Instructions
 
@@ -54,13 +52,11 @@ image:
 12. Brush top of bread with glaze; sprinkle 1 tablespoon oats over.
 13. Bake until bread is golden and sounds hollow when tapped on bottom, about 10 minutes longer.
 14. Transfer to rack; cool in pan Lib10 minutes. Turn out bread onto rack; cool completely.
-15. Can be made 2 weeks ahead. Wrap tight4,  in foil and freeze. If desired, reheat wrapped bread in 350° F oven about 15 minutes.
+15. Can be made 2 weeks ahead. Wrap tight4, in foil and freeze. If desired, reheat wrapped bread in 350° F oven about 15 minutes.
 
 ## Notes
 
-- **Substitutions:** 
-- **Make-ahead / storage:** Can be made 2 weeks ahead. Wrap tightly in foil and freeze. If desired, reheat wrapped bread in 350° F oven about 15 minutes.
-- **Tweaks for next time:** 
+**Make-ahead / storage:** Can be made 2 weeks ahead. Wrap tightly in foil and freeze. If desired, reheat wrapped bread in 350° F oven about 15 minutes.
 
 ## Where It's From
 

@@ -20,8 +20,6 @@ image:
 
 ## Ingredients
 
-### Main
-
 - [ ] 2 cups hot water
 - [ ] 1 ounce dried porcini mushrooms
 - [ ] 1 1 1/2 to 1 3/4-pound loaf unsliced egg bread, crust trimmed, bread cut into 3/4-inch cubes (about 16 cups)
@@ -57,9 +55,9 @@ image:
 
 ## Notes
 
-- **Substitutions:** 
+- **Substitutions:**
 - **Make-ahead / storage:** Cover and chill porcini soaking liquid and stuffing separately (can be made 1 day ahead).
-- **Tweaks for next time:** 
+- **Tweaks for next time:**
 
 ## Where It's From
 

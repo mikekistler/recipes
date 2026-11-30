@@ -29,7 +29,6 @@ class IngredientGroup:
 @fm.generable
 class Recipe:
     title: str = fm.guide("The recipe title.")
-    description: str = fm.guide("One-sentence description of the dish.")
     cuisine: str = fm.guide("Cuisine, e.g. 'American'. Empty string if unknown.")
     meal: list[str] = fm.guide("Lowercase meal types such as breakfast, lunch, dinner, dessert, snack.")
     servings: str = fm.guide("Servings or yield exactly as written. Empty string if not stated.")
@@ -37,7 +36,7 @@ class Recipe:
     cook_time: str = fm.guide("Cook time as written, e.g. '20 minutes'. Empty string if not stated.")
     total_time: str = fm.guide("Total time as written. Empty string if not stated.")
     ingredients: list[IngredientGroup] = fm.guide("Ingredient groups in the order they appear.")
-    instructions: list[str] = fm.guide("Each step of the method in order, without step numbers.")
+    instructions: list[str] = fm.guide("Each step of the method in order, without step numbers or bullets.")
     substitutions: str = fm.guide("Ingredient substitutions mentioned in the recipe. Empty string if none.")
     storage: str = fm.guide("Make-ahead or storage advice mentioned in the recipe. Empty string if none.")
     source: str = fm.guide("Where the recipe came from (book, website, author). Empty string if not stated.")
@@ -80,7 +79,7 @@ def render_frontmatter(template: str, recipe: dict) -> str:
 
     fm = fm.replace("tags:\n  - recipe", "tags:\n  - recipe" + "".join(f"\n  - {m}" for m in meals))
     fm = fm.replace("meal:\n  - dinner", "meal:" + "".join(f"\n  - {m}" for m in meals))
-    fm = re.sub(r'date_added:\n\s+"\{ date \}":', f"date_added: {date.today()}", fm)
+    fm = re.sub(r'date_added: "\{\{date:YYYY-MM-DD\}\}"', f"date_added: {date.today()}", fm)
 
     scalars = {
         "cuisine": recipe["cuisine"],
@@ -103,11 +102,12 @@ def render_body(template: str, recipe: dict) -> str:
             ingredients.append(f"### {group['name']}\n")
         ingredients.append("\n".join(f"- [ ] {item}" for item in group["items"]) + "\n")
 
-    steps = "\n".join(f"{i}. {s}" for i, s in enumerate(recipe["instructions"], 1))
-    source = recipe["source"].strip() or template.split("## Where It's From", 1)[-1].strip()
+    steps = "\n\n".join(recipe["instructions"])
+    description = re.search(r"^> .*$", template, flags=re.M).group(0)
+    source = recipe["source"].strip() or template.split("## Source", 1)[-1].strip()
 
     return "\n".join([
-        f"> {recipe['description']}\n",
+        f"{description}\n",
         "## Ingredients\n",
         *ingredients,
         "## Instructions\n",
@@ -116,7 +116,7 @@ def render_body(template: str, recipe: dict) -> str:
         f"- **Substitutions:** {recipe['substitutions']}",
         f"- **Make-ahead / storage:** {recipe['storage']}",
         "- **Tweaks for next time:** \n",
-        "## Where It's From\n",
+        "## Source\n",
         source,
     ])
 

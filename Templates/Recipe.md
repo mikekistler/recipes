@@ -9,7 +9,6 @@ prep_time:
 cook_time:
 total_time:
 rating:
-favorite: false
 date_added: "{{date:YYYY-MM-DD}}"
 last_made:
 image:
@@ -32,9 +31,7 @@ image:
 
 ## Instructions
 
-1. 
-2. 
-3. 
+<!-- May be numbered steps or just paragraphs -->
 
 ## Notes
 

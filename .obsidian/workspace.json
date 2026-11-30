@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "46751e3d4ce143c3",
+        "id": "6352692bc28d9872",
         "type": "tabs",
         "children": [
           {
-            "id": "15dc50773ce7cab3",
+            "id": "868eb529102a4338",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Recipes/Apple Oatmeal Crunch.md",
-                "mode": "preview",
+                "file": "Recipes/Yankee Oatmeal Molasses Bread.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Apple Oatmeal Crunch"
+              "title": "Yankee Oatmeal Molasses Bread"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Recipes/Apple Oatmeal Crunch.md",
+                "file": "Recipes/Marinated Mushrooms.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Recipes/Apple Oatmeal Crunch.md",
+                "file": "Recipes/Marinated Mushrooms.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Recipes/Apple Oatmeal Crunch.md",
+                "file": "Recipes/Marinated Mushrooms.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,46 +188,47 @@
       "bases:Create new base": false
     }
   },
-  "active": "15dc50773ce7cab3",
+  "active": "868eb529102a4338",
   "lastOpenFiles": [
-    "Images/Pasted image 20261128161632.png",
+    "Recipes/Wookiee Cookies.md",
+    "Recipes/Veal Parmigiana.md",
+    "Recipes/Sugar Cookies.md",
+    "Recipes/Sticky Chicken.md",
+    "Recipes/Spicy Barbecued Chicken.md",
     "Recipes/Sour Cream Lemon Pie.md",
+    "Recipes/Sour Cream Chicken Enchiladas.md",
+    "Recipes/Scampi and Prosciutto.md",
+    "Recipes/Pepper Steak.md",
+    "Recipes/Paella a la Valenciana.md",
+    "Recipes/Oven Fried Herb Chicken.md",
+    "Recipes/Nanaimo Bars.md",
+    "Recipes/Mom's Carrot Cake.md",
+    "Recipes/Marinated Mushrooms.md",
+    "Recipes/Hungarian Fruit Squares.md",
+    "Recipes/Dream Bars.md",
+    "Recipes/Cinnamon-Frosted Raisin Bar.md",
+    "Recipes/Beef Burgundy.md",
     "Recipes/Apple Oatmeal Crunch.md",
+    "Templates/Recipe.md",
+    "Recipes/Spinach Soufflé.md",
+    "Images/Pasted image 20261128161632.png",
     "Recipes/Simple Texas Pecan Pie.md",
     "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
     "Recipes/Pasta with Spinach, Sausage, and Roquefort Cream Sauce.md",
-    "Templates/Recipe.md",
     "Templates/Source.md",
     "Techniques/Prep of whole beef tenderloin.md",
-    "Techniques/How to Melt Chocolate.md",
-    "Recipes/Tutti's French Toast.md",
-    "Recipes/Yankee Oatmeal Molasses Bread.md",
-    "Recipes/Texas Pecan Pie.md",
     "Menus/Thanksgiving.canvas",
     "Images/yankee_oatmeal_molasses_bread.png",
-    "Recipes/Roast Turkey with Herb Rub and Shitake Mushroom Gravy.md",
     "Techniques",
-    "Recipes/Matt's Coffee Cake.md",
-    "README.md",
-    "Recipes/Northwestern Wild Mushroom Stuffing.md",
-    "Sources/Bon Appétit.md",
     "Menus",
-    "Recipes/Foolproof Pancakes.md",
-    "Recipes/Roast Turkey with Herb Rub and Shitake Mushr oom Gravy.md",
     "Foolproof Pancakes.pdf",
-    "Recipes/Dream Bars.md",
     "README.md.new",
     "recipe_llm.swift.new",
     "pdf_to_recipe.py",
     "recipe_llm.swift",
-    "00-START-HERE.md",
     "RECIPE_CONVERTER_README.txt",
     "__pycache__/setup.cpython-314.pyc",
     "__pycache__/batch_convert_recipes.cpython-314.pyc",
-    "SETUP_COMPLETE.md",
-    "SETUP_SUMMARY.md",
-    "QUICKSTART.md",
-    "CONVERTER_README.md",
     "Images/A Taste Of Oregon.jpg",
     "Sources/A Taste Of Oregon.jpg"
   ]

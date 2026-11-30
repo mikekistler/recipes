@@ -20,8 +20,6 @@ image:
 
 ## Ingredients
 
-### Main
-
 - [ ] 1 cup granulated sugar
 - [ ] ¼ cup lemon juice
 - [ ] ¼ cup cornstarch
@@ -38,10 +36,6 @@ image:
 Mix sugar and cornstarch together in a saucepan. Add egg yolks, milk, butter, lemon juice, and peel. Cook over medium heat until thick, stirring constantly to avoid scorching. Cool in refrigerator. Stir sour cream into above mixture and pour into baked pie shell. Chill 2 hours. Serve with whipped cream.
 
 ## Notes
-
-- **Substitutions:** 
-- **Make-ahead / storage:** 
-- **Tweaks for next time:** 
 
 ## Where It's From
 

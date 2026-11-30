@@ -20,8 +20,6 @@ image:
 
 ## Ingredients
 
-### Main
-
 - [ ] 1 cup all-purpose flour
 - [ ] 3/4 cup buttermilk
 - [ ] 1/4 cup whole milk
@@ -50,9 +48,9 @@ image:
 
 ## Notes
 
-- **Substitutions:** 
-- **Make-ahead / storage:** 
-- **Tweaks for next time:** 
+- **Substitutions:**
+- **Make-ahead / storage:**
+- **Tweaks for next time:**
 
 ## Where It's From
 

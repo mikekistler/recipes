@@ -2,7 +2,7 @@
 	"nodes":[
 		{"id":"49da28f946e9c537","type":"file","file":"Recipes/Roast Turkey with Herb Rub and Shitake Mushroom Gravy.md","x":-400,"y":-240,"width":400,"height":400},
 		{"id":"880f85a33c3d92c2","type":"file","file":"Recipes/Northwestern Wild Mushroom Stuffing.md","x":20,"y":-240,"width":400,"height":400},
-		{"id":"f4ae05969eb11dc3","x":-400,"y":220,"width":400,"height":400,"type":"file","file":"Recipes/Yankee Oatmeal Molasses Bread.md"},
+		{"id":"f4ae05969eb11dc3","type":"file","file":"Recipes/Yankee Oatmeal Molasses Bread.md","x":-400,"y":220,"width":400,"height":400},
 		{"id":"89d71f6f3ea62e00","type":"file","file":"Recipes/Simple Texas Pecan Pie.md","x":-400,"y":680,"width":400,"height":400}
 	],
 	"edges":[]
