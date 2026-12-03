@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Recipes/Yankee Oatmeal Molasses Bread.md",
+                "file": "Recipes/Simple Texas Pecan Pie.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Yankee Oatmeal Molasses Bread"
+              "title": "Simple Texas Pecan Pie"
             }
           }
         ]
@@ -190,6 +190,7 @@
   },
   "active": "868eb529102a4338",
   "lastOpenFiles": [
+    "Recipes/Yankee Oatmeal Molasses Bread.md",
     "Recipes/Wookiee Cookies.md",
     "Recipes/Veal Parmigiana.md",
     "Recipes/Sugar Cookies.md",
@@ -216,7 +217,6 @@
     "Recipes/Linguine with Chicken, Leeks, and Tomatoes.md",
     "Recipes/Pasta with Spinach, Sausage, and Roquefort Cream Sauce.md",
     "Templates/Source.md",
-    "Techniques/Prep of whole beef tenderloin.md",
     "Menus/Thanksgiving.canvas",
     "Images/yankee_oatmeal_molasses_bread.png",
     "Techniques",

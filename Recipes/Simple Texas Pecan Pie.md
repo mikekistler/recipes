@@ -38,13 +38,13 @@ image:
 2. Melt the chocolate in the microwave. (see [[How to Melt Chocolate]])
 3. Spread chocolate over inside of crust.
 4. Freeze crust until chocolate is set, about 20 minutes.
-5. Position rack in center of oven and preheat to 425 F.
+5. Position rack in center of oven and preheat to 400 F.
 6. Sprinkle nuts onto chocolate on crust bottom.
-7. Using electric mixer, beat ﬁrst 4 ingredients until smooth.
+7. Using electric mixer, combine the brown sugar, corn syrup, bourbon, and vanilla extract and beat until smooth.
 8. Add eggs 1 at a time, beating just to blend after each addition.
 9. Mix in butter.
 10. Pour filling into crust.
-11. Bake until center of pie is loosely set and top is brown, covering edges with foil if browning quickly, about 55 minutes.
+11. Bake until center of pie is loosely set and top is brown, covering edges with foil if browning quickly, about 45-55 minutes.
 12. Cool.
 
 ## Notes
